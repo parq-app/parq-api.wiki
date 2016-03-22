@@ -7,4 +7,15 @@
 
 ## `PUT /accept`
 - change reservation to state `accepted`
-- 
+- add reservation to /users/active[Driver|Host]Reservations
+
+## `PUT /occupied`
+- change reservationt to state `occupied`
+- start occupied time for pricing purposes
+
+## `PUT /finish`
+- change reservation to state `finished`
+- remove entry from activeHostReservation
+- end occupied time for pricing purposes
+- readd loc to the free list
+- free up the spot
