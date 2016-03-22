@@ -1,5 +1,5 @@
 ![State diagram](https://docs.google.com/drawings/d/1cDx-28a8SFNG3AwbWo9ZmzBT6C1C0TvdzjwcgHdJGpM/pub?w=960&h=720)
-
+### Reservations
 ## `POST /reservation`
 - create new reservation with state `reserved`
 - remove loc from free list of closest free spot
@@ -24,3 +24,5 @@
 - change reservation to state `reviewed`
 - remove entry from activeDriverReservations
 - add relevant review information to Spot
+
+### Spots
