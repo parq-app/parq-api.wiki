@@ -15,7 +15,12 @@
 
 ## `PUT /finish`
 - change reservation to state `finished`
-- remove entry from activeHostReservation
+- remove entry from activeHostReservations
 - end occupied time for pricing purposes
 - readd loc to the free list
 - free up the spot
+
+## `PUT /review`
+- change reservation to state `reviewed`
+- remove entry from activeDriverReservations
+- add relevant review information to Spot
